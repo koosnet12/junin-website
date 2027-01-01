@@ -227,7 +227,7 @@ home = f'''<section class="hero">
   <div class="wrap">
     <span class="eyebrow">Steel Grating Manufacturer · Korea</span>
     <h1>Steel grating for Korea's industrial plants, made by <em>JUNIN</em></h1>
-    <p class="lead">From petrochemical plants and power stations to semiconductor fabs and data centers, we have delivered 37,300 tons of steel grating over the past ten years.</p>
+    <p class="lead">From petrochemical plants and power stations to semiconductor fabs and data centers, we have delivered 37,400 tons of steel grating over the past ten years.</p>
     <div class="btns">
       <a class="btn btn-red" href="contact.html">Request a Quote</a>
       <a class="btn btn-line" href="products.html">View Products</a>
@@ -235,8 +235,8 @@ home = f'''<section class="hero">
   </div>
 </section>
 ''' + stats_en([
-    ('37,300<small>t</small>', 'Delivered over 10 years'),
-    ('6,205', 'Delivery orders'),
+    ('37,400<small>t</small>', 'Delivered over 10 years'),
+    ('6,291', 'Delivery orders'),
     ('350<small>+</small>', 'Customers'),
     ('<span class="pre">Up to</span>1,000<small>t/mo</small>', 'Grating production capacity'),
 ]) + f'''
@@ -316,7 +316,7 @@ home = f'''<section class="hero">
   </div>
 </section>
 ''' + cta_band()
-page('index', 'Home', f'{CO}, a steel grating manufacturer in Korea. Three automatic projection welding machines, capacity up to 1,000 t per month, 37,300 t delivered over 10 years.', home)
+page('index', 'Home', f'{CO}, a steel grating manufacturer in Korea. Three automatic projection welding machines, capacity up to 1,000 t per month, 37,400 t delivered over 10 years.', home)
 
 # =====================================================================
 # Company
@@ -353,7 +353,7 @@ company = sub_hero('Company', 'A steel grating specialist<br>built on skill and 
     </div>
     <div class="prose">
       <p>Thank you for visiting {CO}.</p>
-      <p>Founded in 2016, JUNIN is a manufacturer dedicated to steel grating. At our head office and plant in Hwaseong, Gyeonggi-do, we manage the entire process, from receiving raw material through automatic projection welding, fabrication, hot-dip galvanizing and inspection to shipment. Over the past ten years we have delivered 37,300 tons of grating and stair treads to more than 350 customers.</p>
+      <p>Founded in 2016, JUNIN is a manufacturer dedicated to steel grating. At our head office and plant in Hwaseong, Gyeonggi-do, we manage the entire process, from receiving raw material through automatic projection welding, fabrication, hot-dip galvanizing and inspection to shipment. Over the past ten years we have delivered 37,400 tons of grating and stair treads to more than 350 customers.</p>
       <p>Our grating is in service where safety matters most: petrochemical plants, power stations, data centers and airports. Every product is made to the customer's design, with tolerances per NAAMM and quality and environmental management certified to ISO 9001 and ISO 14001.</p>
       <p>We will keep our promise of "skill and trust" and continue to put our customers' sites first.</p>
       <p style="font-weight:700;margin-top:.6em">{CEOS}, Co-CEOs, {CO}</p>
@@ -693,10 +693,10 @@ CLIENTS = ['Daewoo ST', 'Geumseong E&C', 'Hanmaek Heavy Industries', 'POSCO Plan
 clients = ''.join(f'<li>{esc(c)}</li>' for c in CLIENTS)
 ptable = ''.join(f'<tr><td><span style="color:var(--red);font-weight:700;font-size:14px">{esc(tr(FIELD, r["분야"]))}</span></td><th scope="row">{esc(tr(PROJ, r["프로젝트"]))}</th><td>{esc(tr(CLIENT, r["발주처"]))}</td><td class="num" style="font-size:17px">{esc(period(r["시기"]))}</td><td class="r num" style="font-size:18px">approx. {int(r["납품량(톤)"]):,}</td></tr>' for r in PROJECTS)
 
-projects = sub_hero('Track Record', '37,300 tons in ten years, chosen by more than 350 customers', 'From April 2016 to early November 2026 we delivered 6,205 orders. Floors and walkways at petrochemical plants, semiconductor fabs, power stations, data centers and airports are built with JUNIN grating.', '17-bundle-packing-2.jpg',
+projects = sub_hero('Track Record', '37,400 tons in ten years, chosen by more than 350 customers', 'From April 2016 to December 2026 we delivered 6,291 orders. Floors and walkways at petrochemical plants, semiconductor fabs, power stations, data centers and airports are built with JUNIN grating.', '17-bundle-packing-2.jpg',
     '<div class="btns"><a class="btn btn-red" href="contact.html">Request a Quote</a></div>') + stats_en([
-    ('37,300<small>t</small>', 'Delivered over 10 years'),
-    ('6,205', 'Delivery orders'),
+    ('37,400<small>t</small>', 'Delivered over 10 years'),
+    ('6,291', 'Delivery orders'),
     ('350<small>+</small>', 'Customers'),
     ('4,736<small>t</small>', 'Delivered in 2020'),
 ]) + f'''
@@ -706,7 +706,7 @@ projects = sub_hero('Track Record', '37,300 tons in ten years, chosen by more th
       <p>With capacity of up to 1,000 tons a month, we have headroom to meet delivery dates even in years when large projects overlap.</p></div>
     <div class="chart-box">
       <div class="chart-scroll">{annual_chart()}</div>
-      <p class="note">By delivery date. 2016 covers April onward (after founding); 2026 covers deliveries through early November (grey bars). Ten-year total approx. 37,300 t.</p>
+      <p class="note">By delivery date. 2016 covers April onward, after founding (grey bar); 2026 covers deliveries through December. Ten-year total approx. 37,400 t.</p>
     </div>
   </div>
 </section>
@@ -716,12 +716,12 @@ projects = sub_hero('Track Record', '37,300 tons in ten years, chosen by more th
     <div style="display:grid;gap:18px">
       <span class="eyebrow">Product Mix</span>
       <h2 style="font-size:clamp(26px,3.2vw,38px)">What we deliver</h2>
-      <p class="prose">Over the same period, 95% of volume (approx. 35,400 t) was grating and 5% (approx. 1,950 t) was stair treads. By bearing bar type, I-bar and serrated I-bar account for 70%.</p>
+      <p class="prose">Over the same period, 95% of volume (approx. 35,500 t) was grating and 5% (approx. 1,960 t) was stair treads. By bearing bar type, I-bar and serrated I-bar account for 70%.</p>
     </div>
     <div class="chart-box">
       <span class="chart-title">Share of deliveries by bearing bar type</span>
       <div class="bars-h">{mix}</div>
-      <p class="note">April 2016 to early November 2026, by material specification</p>
+      <p class="note">April 2016 to December 2026, by material specification</p>
     </div>
   </div>
 </section>
@@ -747,7 +747,7 @@ projects = sub_hero('Track Record', '37,300 tons in ten years, chosen by more th
   </div>
 </section>
 ''' + cta_band()
-page('projects', 'Track Record', '37,300 t and 6,205 orders delivered over ten years since 2016. Annual delivery volume, key projects by sector and main customers.', projects)
+page('projects', 'Track Record', '37,400 t and 6,291 orders delivered over ten years since 2016. Annual delivery volume, key projects by sector and main customers.', projects)
 
 # =====================================================================
 # Contact
