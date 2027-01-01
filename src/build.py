@@ -245,7 +245,7 @@ def proj_cards(rows):
     for r in rows:
         out.append(f'''<article class="proj">
   <span class="field">{esc(r["분야"])}</span>
-  <h3>{esc(r["프로젝트"].replace("(P3 P4 등)", "(P3, P4 등)"))}</h3>
+  <h3>{esc(r["프로젝트"].replace("(P3 P4 P5 등)", "(P3, P4, P5 등)"))}</h3>
   <span class="client">{esc(r["발주처"])}</span>
   <div class="meta"><span>{esc(r["시기"])}</span><span class="num">약 {int(r["납품량(톤)"]):,}<small>톤</small></span></div>
 </article>''')
@@ -724,7 +724,7 @@ mix_max = max(float(r['납품량(톤)']) for r in MIX)
 mix = ''.join(f'''<div class="row"><span>{esc("기타" if r["베어링 바 형식"].startswith("Dense") else r["베어링 바 형식"])}</span><div class="track"><div class="fill" style="width:{float(r["납품량(톤)"])/mix_max*100:.1f}%"></div></div><span class="val">{float(r["비중(%)"]):.0f}<small>%</small></span></div>''' for r in MIX)
 CLIENTS = ['금성E&C','대우에스티','세방테크','승영기업','신안건업','약동산업','영신','영화엔지니어링','포스코플랜텍','한맥중공업']
 clients = ''.join(f'<li>{esc(c)}</li>' for c in CLIENTS)
-ptable = ''.join(f'<tr><td><span style="color:var(--red);font-weight:700;font-size:14px">{esc(r["분야"])}</span></td><th scope="row">{esc(r["프로젝트"].replace("(P3 P4 등)","(P3, P4 등)"))}</th><td>{esc(r["발주처"])}</td><td class="num" style="font-size:17px">{esc(r["시기"])}</td><td class="r num" style="font-size:18px">약 {int(r["납품량(톤)"]):,}</td></tr>' for r in PROJECTS)
+ptable = ''.join(f'<tr><td><span style="color:var(--red);font-weight:700;font-size:14px">{esc(r["분야"])}</span></td><th scope="row">{esc(r["프로젝트"].replace("(P3 P4 P5 등)","(P3, P4, P5 등)"))}</th><td>{esc(r["발주처"])}</td><td class="num" style="font-size:17px">{esc(r["시기"])}</td><td class="r num" style="font-size:18px">약 {int(r["납품량(톤)"]):,}</td></tr>' for r in PROJECTS)
 
 projects = sub_hero('Track Record', '10년간 37,500톤, 350곳 이상의 고객사가 선택한 스틸 그레이팅', '2016년 4월부터 2026년 12월까지 6,295건의 작업을 납품했습니다. 석유화학 플랜트와 반도체 공장, 발전소, 데이터센터, 공항까지 산업 현장의 바닥과 통로를 준인산업이 만들었습니다.', '17-bundle-packing-2.jpg',
     '<div class="btns"><a class="btn btn-red" href="contact.html">견적 문의</a></div>') + stats([
