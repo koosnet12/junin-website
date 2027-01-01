@@ -152,7 +152,7 @@ CLIENT = {'삼성물산': 'Samsung C&T', 'S-OIL': 'S-OIL', 'GS칼텍스': 'GS Ca
           'DL이앤씨': 'DL E&C', '한국남동발전': 'Korea South-East Power (KOEN)', 'LS MnM': 'LS MnM',
           '롯데GS케미칼': 'Lotte GS Chemical', 'GS건설': 'GS E&C', '현대모비스': 'Hyundai Mobis'}
 PROJ = {
-    '삼성전자 고덕·동탄 공장 신설(P3 P4 등)': 'Samsung Electronics Godeok & Dongtan fabs (P3, P4, etc.)',
+    '삼성전자 고덕·동탄 공장 신설(P3 P4 P5 등)': 'Samsung Electronics Godeok & Dongtan fabs (P3, P4, P5, etc.)',
     'SHAHEEN PROJECT': 'SHAHEEN Project',
     'MFC Project': 'MFC Project',
     'HPC Project': 'HPC Project',
