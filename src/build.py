@@ -226,7 +226,7 @@ def annual_chart():
         x = ml + slot * i + (slot - bw) / 2
         h = ph * v / ymax
         y = mt + ph - h
-        partial = yr in (2016, 2026)
+        partial = yr == 2016
         fill = '#a9b0b4' if partial else '#231916'
         s.append(f'<rect x="{x:.1f}" y="{y:.1f}" width="{bw:.1f}" height="{h:.1f}" fill="{fill}"/>')
         s.append(f'<text x="{x+bw/2:.1f}" y="{y-8:.1f}" text-anchor="middle" font-family="Barlow Condensed, sans-serif" font-size="16" font-weight="600" fill="#231916">{v:,.0f}</text>')
@@ -256,7 +256,7 @@ home = f'''<section class="hero">
   <div class="wrap">
     <span class="eyebrow">Steel Grating Manufacturer</span>
     <h1>대한민국 산업 현장을 받치는 그레이팅, <em>준인산업</em>이 만듭니다</h1>
-    <p class="lead">석유화학 플랜트에서 발전소, 반도체 공장, 데이터센터까지. 지난 10년간 37,300톤의 스틸 그레이팅을 납품했습니다.</p>
+    <p class="lead">석유화학 플랜트에서 발전소, 반도체 공장, 데이터센터까지. 지난 10년간 37,500톤의 스틸 그레이팅을 납품했습니다.</p>
     <div class="btns">
       <a class="btn btn-red" href="contact.html">견적 문의</a>
       <a class="btn btn-line" href="products.html">제품 보기</a>
@@ -264,8 +264,8 @@ home = f'''<section class="hero">
   </div>
 </section>
 ''' + stats([
-    ('37,300<small>톤</small>', '10년간 누적 납품'),
-    ('6,205<small>건</small>', '납품 작업'),
+    ('37,500<small>톤</small>', '10년간 누적 납품'),
+    ('6,295<small>건</small>', '납품 작업'),
     ('350<small>곳+</small>', '거래 기업'),
     ('<span class="pre">월 최대</span>1,000<small>톤</small>', '그레이팅 생산 규모'),
 ]) + f'''
@@ -346,7 +346,7 @@ home = f'''<section class="hero">
 </section>
 ''' + cta_band()
 
-page('index', '홈', '스틸 그레이팅 전문 제조기업 (주)준인산업. 자동 압접기 3기, 월 최대 1,000톤 규모, 10년간 37,300톤 납품.', home)
+page('index', '홈', '스틸 그레이팅 전문 제조기업 (주)준인산업. 자동 압접기 3기, 월 최대 1,000톤 규모, 10년간 37,500톤 납품.', home)
 
 # =====================================================================
 # 회사소개
@@ -383,7 +383,7 @@ company = sub_hero('Company', '기술과 신뢰로 이어가는<br>스틸 그레
     </div>
     <div class="prose">
       <p>안녕하십니까. 주식회사 준인산업 홈페이지를 찾아주셔서 감사합니다.</p>
-      <p>준인산업은 2016년 설립 이래 스틸 그레이팅 한 길을 걸어온 전문 제조기업입니다. 경기도 화성 본사·공장에서 원자재 입고부터 자동 압접, 제작, 용융아연도금, 검사, 출고까지 전 공정을 관리하며, 지난 10년간 350곳이 넘는 고객사에 37,300톤의 그레이팅과 계단 발판을 납품했습니다.</p>
+      <p>준인산업은 2016년 설립 이래 스틸 그레이팅 한 길을 걸어온 전문 제조기업입니다. 경기도 화성 본사·공장에서 원자재 입고부터 자동 압접, 제작, 용융아연도금, 검사, 출고까지 전 공정을 관리하며, 지난 10년간 350곳이 넘는 고객사에 37,500톤의 그레이팅과 계단 발판을 납품했습니다.</p>
       <p>석유화학 플랜트, 발전소, 데이터센터, 공항 등 안전이 가장 중요한 현장에서 준인산업의 그레이팅이 쓰이고 있습니다. 모든 제품은 고객의 설계에 맞추어 제작하고, 미국 건축금속제조협회(NAAMM) 기준의 공차와 ISO 9001·ISO 14001 품질·환경경영 시스템으로 관리합니다.</p>
       <p>앞으로도 "기술과 신뢰로 이어가는 준인산업"이라는 약속을 지키며, 고객의 현장을 먼저 생각하는 회사가 되겠습니다.</p>
       <p style="font-weight:700;margin-top:.6em">주식회사 준인산업 공동대표이사 이덕근, 구형근</p>
@@ -726,10 +726,10 @@ CLIENTS = ['금성E&C','대우에스티','세방테크','승영기업','신안�
 clients = ''.join(f'<li>{esc(c)}</li>' for c in CLIENTS)
 ptable = ''.join(f'<tr><td><span style="color:var(--red);font-weight:700;font-size:14px">{esc(r["분야"])}</span></td><th scope="row">{esc(r["프로젝트"].replace("(P3 P4 등)","(P3, P4 등)"))}</th><td>{esc(r["발주처"])}</td><td class="num" style="font-size:17px">{esc(r["시기"])}</td><td class="r num" style="font-size:18px">약 {int(r["납품량(톤)"]):,}</td></tr>' for r in PROJECTS)
 
-projects = sub_hero('Track Record', '10년간 37,300톤, 350곳 이상의 고객사가 선택한 스틸 그레이팅', '2016년 4월부터 2026년 11월 초까지 6,205건의 작업을 납품했습니다. 석유화학 플랜트와 반도체 공장, 발전소, 데이터센터, 공항까지 산업 현장의 바닥과 통로를 준인산업이 만들었습니다.', '17-bundle-packing-2.jpg',
+projects = sub_hero('Track Record', '10년간 37,500톤, 350곳 이상의 고객사가 선택한 스틸 그레이팅', '2016년 4월부터 2026년 12월까지 6,295건의 작업을 납품했습니다. 석유화학 플랜트와 반도체 공장, 발전소, 데이터센터, 공항까지 산업 현장의 바닥과 통로를 준인산업이 만들었습니다.', '17-bundle-packing-2.jpg',
     '<div class="btns"><a class="btn btn-red" href="contact.html">견적 문의</a></div>') + stats([
-    ('37,300<small>톤</small>', '10년간 누적 납품'),
-    ('6,205<small>건</small>', '납품 작업'),
+    ('37,500<small>톤</small>', '10년간 누적 납품'),
+    ('6,295<small>건</small>', '납품 작업'),
     ('350<small>곳+</small>', '거래 기업'),
     ('4,736<small>톤</small>', '2020년 한 해 납품량'),
 ]) + f'''
@@ -739,7 +739,7 @@ projects = sub_hero('Track Record', '10년간 37,300톤, 350곳 이상의 고객
       <p>월 최대 1,000톤 규모의 생산능력으로 대형 프로젝트가 겹치는 해에도 납기를 맞출 여유가 있습니다.</p></div>
     <div class="chart-box">
       <div class="chart-scroll">{annual_chart()}</div>
-      <p class="note">납기일 기준. 2016년은 4월 설립 이후, 2026년은 11월 초 납기분까지(회색 막대). 10년 합계 약 37,300톤.</p>
+      <p class="note">납기일 기준. 2016년은 4월 설립 이후 납기분(회색 막대), 2026년은 12월 납기분까지. 10년 합계 약 37,500톤.</p>
     </div>
   </div>
 </section>
@@ -749,12 +749,12 @@ projects = sub_hero('Track Record', '10년간 37,300톤, 350곳 이상의 고객
     <div style="display:grid;gap:18px">
       <span class="eyebrow">Product Mix</span>
       <h2 style="font-size:clamp(26px,3.2vw,38px)">납품 제품 구성</h2>
-      <p class="prose">같은 기간 납품량의 95%(약 35,400톤)가 그레이팅, 5%(약 1,950톤)가 계단 발판입니다. 베어링 바 형식으로는 I-Bar와 톱니 I-Bar가 70%를 차지합니다.</p>
+      <p class="prose">같은 기간 납품량의 95%(약 35,600톤)가 그레이팅, 5%(약 1,970톤)가 계단 발판입니다. 베어링 바 형식으로는 I-Bar와 톱니 I-Bar가 70%를 차지합니다.</p>
     </div>
     <div class="chart-box">
       <span class="chart-title">베어링 바 형식별 납품 비중</span>
       <div class="bars-h">{mix}</div>
-      <p class="note">2016.4~2026.11 초, 자재사양 기준</p>
+      <p class="note">2016.4~2026.12, 자재사양 기준</p>
     </div>
   </div>
 </section>
@@ -780,7 +780,7 @@ projects = sub_hero('Track Record', '10년간 37,300톤, 350곳 이상의 고객
   </div>
 </section>
 ''' + cta_band()
-page('projects', '실적', '2016년부터 10년간 37,300톤, 6,205건 납품. 연도별 납품량, 분야별 대표 프로젝트, 주요 거래처.', projects)
+page('projects', '실적', '2016년부터 10년간 37,500톤, 6,295건 납품. 연도별 납품량, 분야별 대표 프로젝트, 주요 거래처.', projects)
 
 # =====================================================================
 # 견적 문의
